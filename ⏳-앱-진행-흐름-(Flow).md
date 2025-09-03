@@ -47,4 +47,34 @@
 
 ---
 
-## 📊 흐름도 다이어그램 (텍스트 버전)
+## 📊 흐름도 다이어그램
+
+```
+[사용자] 
+   │
+   ▼
+브라우저 로드 → index.js 초기화
+   │
+   ▼
+사이드바.load() ←→ API.listDocuments()
+   │
+   ▼
+문서 선택/추가/삭제
+   │
+   ▼
+navigate("/documents/:id") → router.handleRoute()
+   │
+   ▼
+Editor.openDocument(id) ←→ API.getDocument(id)
+   │
+   ▼
+사용자 입력 (디바운스)
+   │
+   ▼
+API.updateDocument() → 성공 시 이벤트 dispatch
+   │
+   ▼
+Sidebar.updateTitle() ← 이벤트 수신
+```
+
+<br/>
