@@ -1,0 +1,5 @@
+### [📌 기능 단위 할 일 목록](https://github.com/prgrms-fe-devcourse/FE7-Project1-TEAM-5/wiki/%F0%9F%93%8C-%EA%B8%B0%EB%8A%A5-%EB%8B%A8%EC%9C%84-%ED%95%A0-%EC%9D%BC-%EB%AA%A9%EB%A1%9D)
+
+### [🖋️ 버그 및 해결 과정](https://github.com/prgrms-fe-devcourse/FE7-Project1-TEAM-5/wiki/%F0%9F%96%8B%EF%B8%8F-%EB%B2%84%EA%B7%B8-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+
+<br/>
